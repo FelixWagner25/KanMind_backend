@@ -1,13 +1,13 @@
 # KanMind
 
-KanMind is a backend for a task management application following the Kanban style. It comprises the management of boards, tasks, comments and token-based authentication are part of this project.
-This projekct was developed as part of the Developer Akademie Backend Course.
+KanMind is a backend for a task management application following the Kanban style. It comprises the management of boards, tasks, comments and token-based authentication.
+This project was developed as part of the Developer Akademie Backend Course.
 
 ## Features
 
 - User registration and login with token authentication,
 - Email availability check,
-- Task Board management with owners and member,
+- Task board management with owners and members,
 - Task management with creation, assignment, review assignment and comments,
 - Permission management depending on owners and members.
 
@@ -41,7 +41,7 @@ pip install -r requirements.txt
 python manage.py migrate
 ```
 
-### 6. Run the development server
+### 5. Run the development server
 
 ```bash
 python manage.py runserver
