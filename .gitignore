@@ -12,3 +12,6 @@ auth_app/api/__pycache__/
 auth_app/__pycache__/
 auth_app/migrations/__pycache__/
 core/__pycache__/
+
+# vscode
+.vscode/
