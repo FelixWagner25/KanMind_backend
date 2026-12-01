@@ -1,6 +1,6 @@
 # KanMind
 
-KanMind is a bakcend for a task management application following the Kanban style. It comprises the management of boards, tasks, comments and token-based authentication are part of this project.
+KanMind is a backend for a task management application following the Kanban style. It comprises the management of boards, tasks, comments and token-based authentication are part of this project.
 This projekct was developed as part of the Developer Akademie Backend Course.
 
 ## Features
